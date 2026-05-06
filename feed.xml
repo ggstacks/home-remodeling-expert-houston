@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Home Remodeling Expert Houston - Home Addition Contractor News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest home addition contractor news and tips from Home Remodeling Expert Houston in Houston, TX.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 06 May 2026 13:55:57 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@houstonremodelingexpert.com (Home Remodeling Expert Houston)</managingEditor>
+    <webMaster>info@houstonremodelingexpert.com (Home Remodeling Expert Houston)</webMaster>
+    
+  </channel>
+</rss>
